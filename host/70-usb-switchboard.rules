@@ -1,0 +1,2 @@
+# Lets the logged-in user use the USB switchboard's control interface.
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="cafe", ATTRS{idProduct}=="bae2", MODE="0660", TAG+="uaccess"

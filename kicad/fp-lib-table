@@ -1,0 +1,6 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Type-A")(type "KiCad")(uri "${KIPRJMOD}/Type-A.pretty")(options "")(descr "Vertical USB-A receptacle, from the v6 board"))
+  (lib (name "Type-C")(type "KiCad")(uri "${KIPRJMOD}/Type-C.pretty")(options "")(descr "HRO TYPE-C-31-M-12 with JLCPCB's origin, from the Flatbox rev10"))
+  (lib (name "usb-switchboard")(type "KiCad")(uri "${KIPRJMOD}/usb-switchboard.pretty")(options "")(descr "KiCad footprints turned to match JLCPCB's, made by tools/rotate_footprints.py"))
+)

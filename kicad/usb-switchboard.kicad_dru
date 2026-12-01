@@ -1,0 +1,8 @@
+(version 1)
+
+# Every GND pad connects to the In1 plane, the through-hole ones directly and
+# the SMD ones with a via of their own, whatever the pours on the other
+# layers manage around the routing.
+(rule "GND pads"
+  (constraint min_resolved_spokes 0)
+  (condition "A.Type == 'Pad' && A.NetName == 'GND'"))

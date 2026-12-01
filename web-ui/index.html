@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>USB Switchboard</title>
+<style>
+    html, body {
+        margin: 0;
+        height: 100%;
+        overflow: hidden;
+        background: #f4f3ef;
+        font-family: system-ui, sans-serif;
+    }
+    canvas {
+        display: block;
+        position: fixed;
+        inset: 0;
+        width: 100vw;
+        height: 100vh;
+        touch-action: none;
+    }
+    #toolbar {
+        position: fixed;
+        top: 10px;
+        right: 12px;
+        display: flex;
+        gap: 8px;
+        align-items: center;
+    }
+    #status {
+        position: fixed;
+        right: 16px;
+        bottom: 14px;
+        max-width: calc(50vw - 32px);
+        font-size: 13px;
+        color: #555;
+        text-align: right;
+    }
+    #status.error {
+        color: #b3261e;
+    }
+    button {
+        font: inherit;
+        font-size: 14px;
+        padding: 6px 12px;
+        border: 1px solid #aaa;
+        border-radius: 6px;
+        background: #fff;
+        cursor: pointer;
+    }
+    button:hover:not(:disabled) {
+        background: #eef;
+    }
+    button:disabled {
+        color: #aaa;
+        cursor: default;
+    }
+    #add {
+        position: fixed;
+        left: 16px;
+        bottom: 16px;
+        width: 44px;
+        height: 44px;
+        padding: 0;
+        border-radius: 22px;
+        font-size: 26px;
+        line-height: 1;
+        box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+    }
+    #rename {
+        position: fixed;
+        display: none;
+        font: inherit;
+        text-align: center;
+        border: 2px solid #3366cc;
+        border-radius: 4px;
+        padding: 2px 4px;
+        box-sizing: border-box;
+    }
+</style>
+</head>
+<body>
+<canvas id="canvas"></canvas>
+<div id="status"></div>
+<div id="toolbar">
+    <button id="read" disabled>Read configuration from board</button>
+    <button id="write" disabled>Write configuration to board</button>
+    <button id="connect">Connect to board</button>
+</div>
+<button id="add" title="Add a device">+</button>
+<input id="rename" type="text" spellcheck="false">
+<script src="switchboard.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
